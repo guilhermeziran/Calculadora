@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculadora.css">
+    <script src="calculadora.js" defer></script>
+    <title>Calculadora</title>
+</head>
+<body>
+    <div class="calculadora">
+        <h1>calculadora</h1>
+        <p id="equacao"></p>
+        <p id="resultado"></p>
+        <table>
+            <tr>
+                <td><button class="button" id="buttonC" onclick="limparTudo()">C</button></td>
+                <td><button class="button" onclick="elevado()">x²</button></td>
+                <td><button class="button" onclick="raizQuadrada()">√x</button></td>
+                <td><button class="button" onclick="divisao()">÷</button></td>
+            </tr>
+
+            <tr>
+                <td><button class="button" onclick="insert(this)">7</button></td>
+                <td><button class="button" onclick="insert(this)">8</button></td>
+                <td><button class="button" onclick="insert(this)">9</button></td>
+                <td><button class="button" onclick="insert(this)">×</button></td>
+            </tr>
+
+            <tr>
+                <td><button class="button" onclick="insert(this)">4</button></td>
+                <td><button class="button" onclick="insert(this)">5</button></td>
+                <td><button class="button" onclick="insert(this)">6</button></td>
+                <td><button class="button" onclick="insert(this)">-</button></td>
+            </tr>
+
+            <tr>
+                <td><button class="button" onclick="insert(this)">1</button></td>
+                <td><button class="button" onclick="insert(this)">2</button></td>
+                <td><button class="button" onclick="insert(this)">3</button></td>
+                <td><button class="button" onclick="insert(this)">+</button></td>
+            </tr>
+
+            <tr>
+                <td><button class="buttonApagar" id="buttonApagar" onclick="apagar()">⌦</button></td>
+                <td><button class="button" onclick="insert(this)">0</button></td>
+                <td><button class="button" onclick="point()">,</button></td>
+                <td><button class="buttonEqual" id="buttonEqual" onclick="calcular()">=</button></td>
+            </tr>
+        </table>
+    </div>
