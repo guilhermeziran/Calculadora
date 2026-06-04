@@ -5,13 +5,11 @@
  
 body {
     background-color: #f6ffea;
-}
- 
 h1 {
     font-size: 30px;
     font-weight: bold;
     text-align: center;
-    color: #333;
+    color: rgb(98, 196, 218);
     margin-top: 0;
 }
  
@@ -27,16 +25,29 @@ h1 {
     align-items: center;
     justify-content: space-around;
 }
+
+#equacao {
+    font-size: 20px;
+    color: #ff6f3c;
+    margin-bottom: 5px;
+}
+
+#resultado {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(98, 196, 218);
+    margin-bottom: 20px;
+}
  
 button {
     text-align: center;
-    padding: 8px 12px;
+    padding: 15px 20px;
     cursor: pointer;
     border: none;
     background-color: transparent;
     color: #ff6f3c;
     font-size: 15px;
-    border-radius: 30px;
+    border-radius: 10px;
     transition: background-color 0.20s ease;
 }
  
